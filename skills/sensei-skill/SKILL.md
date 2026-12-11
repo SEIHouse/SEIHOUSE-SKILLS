@@ -2,7 +2,7 @@
 name: sensei-skill
 description: Explain technical work to SENSEI as a founder and product owner using clear outcomes, product consequences, and useful decisions. Apply to progress updates, technical explanations, reviews, and implementation summaries.
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   last_updated: "2026-11-14"
 ---
 

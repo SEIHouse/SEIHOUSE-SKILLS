@@ -3,6 +3,11 @@
 Dates use `YYYY-MM-DD`. Skill update dates describe instruction changes; release
 dates describe the version recorded here.
 
+## [2.1.0] - 2026-12-11
+
+- Added `seihouse-mobile-viewport` for fixed mobile app shells with room for the
+  safe-area header and floating dock, plus layout patterns that avoid long pages.
+
 ## [2.0.0] - 2026-11-14
 
 - Redesigned the suite as ten model-neutral skills with shorter entry points and

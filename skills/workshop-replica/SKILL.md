@@ -2,7 +2,7 @@
 name: workshop-replica
 description: Extract or synchronize a faithful application page, component, or flow in the SEIHouse visual Workshop using isolated mock state, verified source linkage, and portable presentation code. Use for safe visual refinement before a separately authorized production transfer.
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   last_updated: "2026-11-14"
 ---
 

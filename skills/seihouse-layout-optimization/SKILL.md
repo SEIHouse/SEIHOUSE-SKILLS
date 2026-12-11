@@ -2,7 +2,7 @@
 name: seihouse-layout-optimization
 description: Audit and refine a specified UI surface's responsive composition, hierarchy, and usability across viewport sizes and content states. Use for overflow, clipping, cramped or unbalanced layouts, and inaccessible controls while preserving functionality and visual identity.
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   last_updated: "2026-11-14"
 ---
 

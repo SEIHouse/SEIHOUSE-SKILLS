@@ -2,7 +2,7 @@
 name: seihouse-planning
 description: Inspect an existing system and prepare a proportional implementation plan when the user requests planning, requirements need clarification, or a change crosses important contracts. Supports authorized implementation without imposing a separate approval gate.
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   last_updated: "2026-11-14"
 ---
 

@@ -2,7 +2,7 @@
 name: seihouse-components-performance
 description: Diagnose and optimize a specified UI surface's runtime performance, loading, and resilience while preserving its design and functionality. Use for slow interactions, excessive work, resource leaks, or poor behavior on constrained devices and networks.
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   last_updated: "2026-11-14"
 ---
 
