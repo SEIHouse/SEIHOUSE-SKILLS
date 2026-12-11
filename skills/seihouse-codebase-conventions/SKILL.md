@@ -2,7 +2,7 @@
 name: seihouse-codebase-conventions
 description: Locate the existing owner of behavior in SEIHouse repositories and preserve its architecture, data, and public contracts. Use for unfamiliar domain flows, cross-layer changes, or requests to reuse existing SEIHouse systems.
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   last_updated: "2026-11-14"
 ---
 

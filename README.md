@@ -2,7 +2,7 @@
 
 Official AI agent skills for SEIHouse development, design, verification, and delivery.
 
-**Current version: 2.0.0 · Updated: 2026-11-14 (November 14, 2026)**
+**Current version: 2.1.0 · Updated: 2026-12-11 (December 11, 2026)**
 
 Start with the [dated changelog](CHANGELOG.md), [2.0 migration guide](MIGRATION.md),
 or [current and historical downloads](https://github.com/SEIHouse/SEIHOUSE-SKILLS/blob/main/zip/README.md).
@@ -18,6 +18,7 @@ or [current and historical downloads](https://github.com/SEIHouse/SEIHOUSE-SKILL
 | [seihouse-components-performance](skills/seihouse-components-performance/SKILL.md) | Evidence-based runtime, loading, and resilience improvements. |
 | [seihouse-verification](skills/seihouse-verification/SKILL.md) | Implementation validation and focused pre-PR self-review. |
 | [seihouse-layout-optimization](skills/seihouse-layout-optimization/SKILL.md) | Responsive composition, hierarchy, and reachable controls. |
+| [seihouse-mobile-viewport](skills/seihouse-mobile-viewport/SKILL.md) | Fixed mobile app shells with safe-area chrome and content designed to fit. |
 | [seihouse-pr](skills/seihouse-pr/SKILL.md) | PR publishing, check monitoring, and same-branch review fixes. |
 | [sensei-skill](skills/sensei-skill/SKILL.md) | Clear outcomes and meaningful product consequences. |
 | [workshop-replica](skills/workshop-replica/SKILL.md) | Isolated visual replicas with verified source provenance. |
@@ -26,9 +27,9 @@ or [current and historical downloads](https://github.com/SEIHouse/SEIHOUSE-SKILL
 
 The repository includes a general `plugin.json` and a Codex-specific
 `.codex-plugin/plugin.json`. Their shared package metadata stays synchronized.
-The ten entry points live under `skills/`; keep each skill's linked references with
-it. The PR workflow also links to the verification skill, so keep both when copying
-those skills individually.
+The eleven entry points live under `skills/`. Keep each skill's linked references
+with it. The PR workflow also links to the verification skill, so keep both when
+copying those skills individually.
 
 Use your host's supported plugin loading or skill installation mechanism. This
 repository does not claim that every host supports the same discovery paths.

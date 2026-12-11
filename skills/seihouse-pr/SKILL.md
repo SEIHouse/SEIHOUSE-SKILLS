@@ -2,7 +2,7 @@
 name: seihouse-pr
 description: Prepare completed implementation changes, create or update the appropriate GitHub pull request, and follow checks and review feedback through resolution on the same branch. Honor local-only instructions and preserve unrelated work.
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   last_updated: "2026-11-14"
 ---
 

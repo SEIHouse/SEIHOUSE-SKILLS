@@ -13,8 +13,8 @@ from build_release import IGNORED_DIRS, ROOT, release_info
 EXPECTED_SKILLS = {
     'browser-synth-builder', 'creative-ui-translator', 'seihouse-planning',
     'seihouse-codebase-conventions', 'seihouse-components-performance',
-    'seihouse-layout-optimization', 'seihouse-pr', 'seihouse-verification',
-    'sensei-skill', 'workshop-replica',
+    'seihouse-layout-optimization', 'seihouse-mobile-viewport', 'seihouse-pr',
+    'seihouse-verification', 'sensei-skill', 'workshop-replica',
 }
 SHARED_FIELDS = ('name', 'version', 'description', 'author', 'homepage',
                  'repository', 'license', 'keywords')

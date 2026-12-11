@@ -2,7 +2,7 @@
 name: browser-synth-builder
 description: Build a playable browser synthesizer with Web Audio, an onscreen keyboard, touch/mouse/computer-keyboard input, and working sound controls. Use for web instruments that run without a DAW or native plugins; not native VST/AU development or hardware MIDI integration.
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   last_updated: "2026-11-14"
 ---
 

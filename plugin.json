@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "seihouse-skills",
-  "version": "2.0.0",
-  "description": "Ten model-neutral AI agent skills for SEIHouse development, design, verification, and delivery.",
+  "version": "2.1.0",
+  "description": "Eleven model-neutral AI agent skills for SEIHouse development, design, verification, and delivery.",
   "author": {
     "name": "SEIHouse Productions",
     "url": "https://github.com/SEIHouse"

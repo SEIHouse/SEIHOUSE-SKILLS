@@ -2,7 +2,7 @@
 name: seihouse-verification
 description: Verify implementation changes or perform a focused self-review before creating or updating a pull request. Check requirements, affected integrations, and relevant failure cases without expanding the task or repeating completed validation.
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   last_updated: "2026-11-14"
 ---
 
