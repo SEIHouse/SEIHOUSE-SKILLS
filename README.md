@@ -2,7 +2,7 @@
 
 Official AI agent skills for SEIHouse development, design, verification, and delivery.
 
-**Current version: 2.1.0 · Updated: 2026-12-11 (December 11, 2026)**
+**Current version: 2.2.0 · Updated: 2026-12-31 (December 31, 2026)**
 
 Start with the [dated changelog](CHANGELOG.md), [2.0 migration guide](MIGRATION.md),
 or [current and historical downloads](https://github.com/SEIHouse/SEIHOUSE-SKILLS/blob/main/zip/README.md).
@@ -13,6 +13,7 @@ or [current and historical downloads](https://github.com/SEIHouse/SEIHOUSE-SKILL
 |---|---|
 | [browser-synth-builder](skills/browser-synth-builder/SKILL.md) | Playable Web Audio instruments and robust input handling. |
 | [creative-ui-translator](skills/creative-ui-translator/SKILL.md) | Creative interaction briefs and explicitly requested implementations. |
+| [seihouse-swarm](skills/seihouse-swarm/SKILL.md) | Delegate independent work when it saves time or catches important mistakes. |
 | [seihouse-planning](skills/seihouse-planning/SKILL.md) | Proportional planning that respects task authorization and active modes. |
 | [seihouse-codebase-conventions](skills/seihouse-codebase-conventions/SKILL.md) | Existing ownership, domain boundaries, and compatibility. |
 | [seihouse-components-performance](skills/seihouse-components-performance/SKILL.md) | Evidence-based runtime, loading, and resilience improvements. |
@@ -27,9 +28,14 @@ or [current and historical downloads](https://github.com/SEIHouse/SEIHOUSE-SKILL
 
 The repository includes a general `plugin.json` and a Codex-specific
 `.codex-plugin/plugin.json`. Their shared package metadata stays synchronized.
-The eleven entry points live under `skills/`. Keep each skill's linked references
+The twelve entry points live under `skills/`. Keep each skill's linked references
 with it. The PR workflow also links to the verification skill, so keep both when
 copying those skills individually.
+
+On hosts that support automatic skill selection, Swarm can bring in help when
+the work benefits from it. To call it directly, ask “Use SEIHouse Swarm to
+investigate why the app and audio engine disagree.” If the host lacks agent
+support, the lead handles the task directly.
 
 Use your host's supported plugin loading or skill installation mechanism. This
 repository does not claim that every host supports the same discovery paths.
