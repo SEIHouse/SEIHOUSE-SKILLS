@@ -2,7 +2,7 @@
 name: seihouse-mobile-viewport
 description: Build or repair native-style mobile app screens with a locked viewport, a safe-area header, and a floating bottom navigation dock. Use when a mobile screen must fit without vertical scrolling.
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
   last_updated: "2026-12-11"
 ---
 

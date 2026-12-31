@@ -3,6 +3,11 @@
 Dates use `YYYY-MM-DD`. Skill update dates describe instruction changes; release
 dates describe the version recorded here.
 
+## [2.2.0] - 2026-12-31
+
+- Added `seihouse-swarm` for automatic or requested delegation of independent
+  work, with one lead responsible for checking and combining the results.
+
 ## [2.1.0] - 2026-12-11
 
 - Added `seihouse-mobile-viewport` for fixed mobile app shells with room for the

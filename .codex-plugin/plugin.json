@@ -1,7 +1,7 @@
 {
   "name": "seihouse-skills",
-  "version": "2.1.0",
-  "description": "Eleven model-neutral AI agent skills for SEIHouse development, design, verification, and delivery.",
+  "version": "2.2.0",
+  "description": "Twelve model-neutral AI agent skills for SEIHouse development, design, verification, and delivery.",
   "author": {
     "name": "SEIHouse Productions",
     "url": "https://github.com/SEIHouse"
@@ -12,6 +12,7 @@
   "keywords": [
     "seihouse",
     "agent-skills",
+    "multi-agent",
     "creative-coding",
     "ui",
     "audio",
@@ -24,7 +25,7 @@
   "interface": {
     "displayName": "SEIHouse Skills",
     "shortDescription": "SEIHouse's development, design, and release skills.",
-    "longDescription": "Eleven SEIHouse skills for browser audio, creative UI, planning, codebase ownership, performance, verification, responsive layout, fixed mobile viewports, pull requests, communication, and Workshop replicas.",
+    "longDescription": "Twelve SEIHouse skills for agent collaboration, browser audio, creative UI, planning, codebase ownership, performance, verification, responsive layout, fixed mobile viewports, pull requests, communication, and Workshop replicas.",
     "developerName": "SEIHouse Productions",
     "category": "Productivity",
     "capabilities": [],

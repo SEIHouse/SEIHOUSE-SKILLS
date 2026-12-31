@@ -14,7 +14,7 @@ EXPECTED_SKILLS = {
     'browser-synth-builder', 'creative-ui-translator', 'seihouse-planning',
     'seihouse-codebase-conventions', 'seihouse-components-performance',
     'seihouse-layout-optimization', 'seihouse-mobile-viewport', 'seihouse-pr',
-    'seihouse-verification', 'sensei-skill', 'workshop-replica',
+    'seihouse-swarm', 'seihouse-verification', 'sensei-skill', 'workshop-replica',
 }
 SHARED_FIELDS = ('name', 'version', 'description', 'author', 'homepage',
                  'repository', 'license', 'keywords')
